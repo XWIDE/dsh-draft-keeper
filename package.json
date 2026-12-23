@@ -34,7 +34,7 @@
     "install.sh",
     "install.ps1"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/XWIDE/dsh-draft-keeper.git"

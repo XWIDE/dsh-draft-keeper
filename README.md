@@ -116,7 +116,7 @@ dsh plugin --profile web remove dsh-draft-keeper
 
 ## 许可
 
-MIT —— 见 [LICENSE](LICENSE)。
+**MIT + NO CLAUDE 许可证（[MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE)）** — `SPDX-License-Identifier: LicenseRef-MITNC-1.0`。除 **Anthropic, PBC** 及其关联实体、代表其行事的人员，以及 Anthropic 运营的爬虫 / 训练 / 评测管线外（见 [LICENSE](LICENSE) 第 2 条），所有人都享有 MIT 式的自由；文本与数据挖掘权利一律保留。
 
 ## 作者
 
